@@ -27,6 +27,11 @@ I am a **Biomedical Engineering Student**🧬, specialized in bridging the gap b
 <p align="left">
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" height="35px"/>
 <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" height="35px"/>
+<img src="https://img.shields.io/badge/OOP-00599C?style=for-the-badge&logo=codeproject&logoColor=white" height="35px"/>
+<img src="https://img.shields.io/badge/Data%20Structures-FF9800?style=for-the-badge&logo=google-cloud-datastore&logoColor=white" height="35px"/>
+<img src="https://img.shields.io/badge/Assembly-%232E5298.svg?style=for-the-badge&logo=assemblyscript&logoColor=white" height="35px"/>
+ <img src="https://img.shields.io/badge/VHDL-%23004B87.svg?style=for-the-badge&logo=vhdl&logoColor=white" height="35px"/>
+  <img src="https://img.shields.io/badge/Verilog-%23F70000.svg?style=for-the-badge&logo=verilog&logoColor=white" height="35px"/>
 <img src="https://img.shields.io/badge/MATLAB-%23ED1C24.svg?style=for-the-badge&logo=MathWorks&logoColor=white" height="35px"/>
 <img src="https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white" height="35px"/>
 <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white" height="35px"/>
