@@ -1,7 +1,7 @@
 <p align="center">
-![photo_2026-04-02_17-37-47](https://github.com/user-attachments/assets/64543edd-fbba-4b5d-b064-0b6543c3cffe)
-
+  <img src="https://github.com/user-attachments/assets/8c908e6c-3aef-4ed1-8aef-13d10dec8e09" width="100%" alt="Abdallah Farid Banner">
 </p>
+
 
 ## Hey 👋, I'm Abdullah Farid!
 
@@ -9,12 +9,11 @@
 <a href='https://www.facebook.com/share/18hXxoPkhi/'><img align='left' alt="facebook" src="https://img.shields.io/badge/Facebook-%231877F2.svg?style=flat&logo=Facebook&logoColor=white" height='22px'/></a>
 <a href='https://www.instagram.com/abdlallah_farid'><img alt="instagram" src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=flat&logo=Instagram&logoColor=white" height='22px'/></a>
 
-I am a **Biomedical Engineering Student** at Benha University 🧬, specialized in bridging the gap between healthcare and technology. I wear multiple hats: **ML Engineer 🤖**, **Electronics Enthusiast ⚡**, and **Signal Processing Specialist 📉**. I love exploring how AI can revolutionize medical diagnostics and patient care. 🛠️ 
+I am a **Biomedical Engineering Student**🧬, specialized in bridging the gap between healthcare and technology. I wear multiple hats: **ML Engineer 🤖**, **Electronics Enthusiast ⚡**, and **Signal Processing Specialist 📉**. I love exploring how AI can revolutionize medical diagnostics and patient care. 🛠️ 
 <br/>
 
 ### 🧐 More About Me:
 
-- 🔭 &nbsp; I’m currently working on **Smart Bio-feedback Resistance System for ACL Rehab**
 - 🤝 &nbsp; I’m looking to collaborate on **Medical Image Processing or AI-based Diagnostic projects**
 - 🌱 &nbsp; I’m currently learning Advanced Deep Learning**
 - 👨🏻‍💻 &nbsp; Check my repositories for **Patient Monitor Simulations** and **AI tools**
@@ -47,6 +46,7 @@ I am a **Biomedical Engineering Student** at Benha University 🧬, specialized 
 
 ### 📊 Github Stats
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=AbdallahFarid76&show_icons=true&theme=radical" alt="Stats Overview" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdallahFarid76&layout=compact&theme=radical" alt="Most Used Languages" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=AbdallahFarid76&show_icons=true&theme=radical" alt="Abdallah's Stats" />
+  <br><br>
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=AbdallahFarid76&layout=compact&theme=radical" alt="Most Used Languages" />
 </p>
